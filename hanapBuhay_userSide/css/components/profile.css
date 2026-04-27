@@ -1,0 +1,152 @@
+/* ========== PROFILE PAGE ========== */
+
+.profile-page {
+  min-height: calc(100vh - 90px);
+  margin-top: 90px;
+  background-color: #f2f2f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Banner with Avatar */
+.profile-banner {
+  width: 100%;
+  background-color: #f2f2f2;
+  border-bottom: 1.5px solid #e0e0e0;
+  display: flex;
+  justify-content: center;
+  padding: 28px 0 20px 0;
+}
+
+.profile-avatar-wrap {
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #1a1a1a;
+  border: none;
+  display: block;
+}
+
+.profile-avatar-edit {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 26px;
+  height: 26px;
+  background-color: #00bcbc;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.profile-avatar-edit:hover {
+  opacity: 0.8;
+}
+
+/* Form Area */
+.profile-form-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 320px;
+  padding: 40px 0 60px 0;
+}
+
+.profile-title {
+  font-family: "Bold-pop";
+  font-size: 1.5rem;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+/* Fields */
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.profile-label {
+  font-family: "Regular-pop";
+  font-size: 0.9rem;
+  color: #1a1a1a;
+}
+
+.profile-input {
+  background-color: #e8e8e8;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 14px;
+  font-family: "Regular-pop";
+  font-size: 0.9rem;
+  color: #1a1a1a;
+  outline: none;
+  transition:
+    background-color 0.2s ease,
+    border 0.2s ease;
+}
+
+.profile-input:disabled {
+  background-color: #e8e8e8;
+  color: #aaaaaa;
+  cursor: not-allowed;
+}
+
+.profile-input:not(:disabled) {
+  background-color: #ffffff;
+  border: 1.5px solid #00bcbc;
+  cursor: text;
+}
+
+.profile-input:not(:disabled):focus {
+  border-color: #009999;
+}
+
+/* Actions */
+.profile-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.profile-btn {
+  padding: 11px 20px;
+  border-radius: 6px;
+  font-family: "Medium-pop";
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.profile-btn--dark {
+  background-color: #393e46;
+  color: #ffffff;
+  border: none;
+}
+
+.profile-btn--dark:hover {
+  opacity: 0.85;
+}
+
+.profile-btn--outline {
+  background-color: transparent;
+  color: #1a1a1a;
+  border: 1.5px solid #cccccc;
+}
+
+.profile-btn--outline:hover {
+  border-color: #00bcbc;
+  color: #00bcbc;
+}

@@ -1,0 +1,124 @@
+/* ========== MY BOOKINGS HEADER ========== */
+
+.mybookings-wrapper {
+  background-color: #d9f0f0;
+  padding: 20px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 90px;
+  z-index: 998;
+  padding: 20px 7rem 20px 7rem;
+}
+
+.mybookings-title {
+  font-family: "Bold-pop";
+  font-size: 1.5rem;
+  color: #393e46;
+  margin: 0 0 4px 0;
+}
+
+.mybookings-subtitle {
+  font-family: "Regular-pop";
+  font-size: 0.9rem;
+  color: #555555;
+  margin: 0;
+}
+
+/* Filter Button */
+.mybookings-filter-wrap {
+  position: relative;
+}
+
+.mybookings-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #2d2d2d;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-family: "Medium-pop";
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.mybookings-filter:hover {
+  opacity: 0.85;
+}
+
+.filter-arrow {
+  transition: transform 0.2s ease;
+}
+
+.mybookings-filter-wrap.filter-open .filter-arrow {
+  transform: rotate(180deg);
+}
+
+/* Dropdown */
+.filter-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  background-color: #ffffff;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 160px;
+  display: none;
+  flex-direction: column;
+  z-index: 999;
+}
+
+.mybookings-filter-wrap.filter-open .filter-dropdown {
+  display: flex;
+}
+
+.filter-option {
+  background-color: transparent;
+  border: none;
+  border-bottom: 1.5px solid #e0e0e0;
+  padding: 14px 16px;
+  font-family: "Regular-pop";
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.2s ease;
+}
+
+.filter-option:last-child {
+  border-bottom: none;
+}
+
+.filter-option:hover {
+  background-color: #f0f2f4;
+}
+
+.filter-option--completed {
+  background-color: transparent;
+  color: #1a1a1a;
+}
+
+.filter-option--completed:hover {
+  background-color: #27ae60;
+  color: #ffffff;
+}
+
+.filter-option--accepted:hover {
+  background-color: #00bcbc;
+  color: #ffffff;
+}
+
+.filter-option--pending:hover {
+  background-color: #f5a623;
+  color: #ffffff;
+}
+
+.filter-option--cancelled:hover {
+  background-color: #d0021b;
+  color: #ffffff;
+}

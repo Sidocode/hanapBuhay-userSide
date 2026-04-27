@@ -1,0 +1,56 @@
+/* ========== STATS ========== */
+
+.stats-wrapper {
+  background-color: #d9f0f0;
+  padding: 40px 48px;
+}
+
+.stats-container {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-left: 4rem;
+  padding-right: 4rem;
+}
+
+.stats-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 20px 24px;
+  flex: 1;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.stats-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.stats-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.stats-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stats-number {
+  font-family: "Bold-pop";
+  font-size: 1.6rem;
+  color: #1a1a1a;
+}
+
+.stats-label {
+  font-family: "Regular-pop";
+  font-size: 0.95rem;
+  color: #444444;
+  margin: 0;
+}

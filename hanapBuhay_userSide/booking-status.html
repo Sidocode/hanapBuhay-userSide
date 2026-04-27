@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>booking status</title>
+
+    <link rel="stylesheet" href="css/Fonts.css" />
+    <link rel="stylesheet" href="css/components/navbar.css" />
+    <link rel="stylesheet" href="css/components/searchdropdown.css" />
+    <link rel="stylesheet" href="css/components/booking-card.css" />
+    <link rel="stylesheet" href="css/components/viewDetails.css" />
+    <link rel="stylesheet" href="css/components/my-bookings.css" />
+    <link rel="stylesheet" href="css/components/giveReview.css" />
+  </head>
+  <body style="margin: 0; padding: 0; background-color: #f2f3f4">
+    <nav class="nav-wrapper">
+      <div class="nav-container">
+        <!-- Logo -->
+        <a class="nav-logo" href="#">
+          <img src="asset/white-logo.png" alt="Hanapbuhay" />
+        </a>
+
+        <!-- Nav Links — Center -->
+        <ul class="nav-links">
+          <li class="nav-link-item">
+            <a class="nav-link active" href="home.html">Home</a>
+          </li>
+          <li class="nav-link-item">
+            <a class="nav-link" href="booking-status.html">Booking status</a>
+          </li>
+          <li class="nav-link-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+        </ul>
+
+        <!-- Icons — Right -->
+        <div class="nav-icons">
+          <!-- Search -->
+          <a href="#" class="nav-icon-btn" id="searchBtn">
+            <svg
+              width="31"
+              height="30"
+              viewBox="0 0 31 30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M21.6379 21.3L26.0778 25.5M24.6461 14.3C24.6461 19.7124 20.159 24.1 14.6238 24.1C9.08868 24.1 4.60156 19.7124 4.60156 14.3C4.60156 8.88761 9.08868 4.5 14.6238 4.5C20.159 4.5 24.6461 8.88761 24.6461 14.3Z"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </a>
+
+          <!-- Message -->
+          <a href="messages.html" class="nav-icon-btn">
+            <svg
+              width="31"
+              height="30"
+              viewBox="0 0 31 30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9.58796 15.1057V15M15.34 15.1057V15M21.092 15.1057V15M26.844 15C26.844 16.6172 26.4951 18.1547 25.8668 19.5445L26.8462 26.2489L20.9709 24.8125C19.3064 25.7279 17.3856 26.25 15.34 26.25C8.98648 26.25 3.83594 21.2132 3.83594 15C3.83594 8.7868 8.98648 3.75 15.34 3.75C21.6935 3.75 26.844 8.7868 26.844 15Z"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+
+          <!-- Profile -->
+          <a href="profile.html" class="nav-icon-btn">
+            <svg
+              width="31"
+              height="30"
+              viewBox="0 0 31 30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M26.077 25.75L26.0774 21.2504C26.0776 18.765 24.0172 16.75 21.4754 16.75H9.20413C6.66269 16.75 4.60237 18.7644 4.60208 21.2495L4.60156 25.75M19.9417 7.5C19.9417 9.98528 17.8813 12 15.3397 12C12.798 12 10.7376 9.98528 10.7376 7.5C10.7376 5.01472 12.798 3 15.3397 3C17.8813 3 19.9417 5.01472 19.9417 7.5Z"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- MY BOOKINGS HEADER -->
+    <div class="mybookings-wrapper">
+      <div class="mybookings-left">
+        <h2 class="mybookings-title">My Bookings</h2>
+        <p class="mybookings-subtitle">
+          Manage and track all your service bookings
+        </p>
+      </div>
+      <div class="mybookings-right">
+        <div class="mybookings-filter-wrap" id="filterWrap">
+          <button class="mybookings-filter" id="filterBtn">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M3 6H21M6 12H18M10 18H14"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+            Filter
+            <svg
+              class="filter-arrow"
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M6 9L12 15L18 9"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+
+          <!-- Dropdown -->
+          <div class="filter-dropdown" id="filterDropdown">
+            <button class="filter-option filter-option--completed">
+              Completed
+            </button>
+            <button class="filter-option filter-option--accepted">
+              Accepted
+            </button>
+            <button class="filter-option filter-option--pending">
+              Pending
+            </button>
+            <button class="filter-option filter-option--cancelled">
+              Cancelled
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== SEARCH DROPDOWN ========== -->
+    <div class="search-wrapper" id="searchDropdown">
+      <div class="search-container">
+        <!-- Search Input -->
+        <div class="search-input-wrap">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 31 30"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M21.6379 21.3L26.0778 25.5M24.6461 14.3C24.6461 19.7124 20.159 24.1 14.6238 24.1C9.08868 24.1 4.60156 19.7124 4.60156 14.3C4.60156 8.88761 9.08868 4.5 14.6238 4.5C20.159 4.5 24.6461 8.88761 24.6461 14.3Z"
+              stroke="#888"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+          </svg>
+          <input type="text" class="search-input" placeholder="Search" />
+        </div>
+
+        <hr class="search-divider" />
+
+        <!-- Search Columns -->
+        <!-- Search Columns -->
+        <div class="search-columns">
+          <div class="search-col search-col-border">
+            <p class="search-col-title">Popular services</p>
+            <ul class="search-col-list">
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+            </ul>
+          </div>
+
+          <div class="search-col">
+            <p class="search-col-title">All services</p>
+            <ul class="search-col-list">
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+            </ul>
+          </div>
+
+          <div class="search-col">
+            <p class="search-col-title">All cities</p>
+            <ul class="search-col-list">
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+            </ul>
+          </div>
+
+          <div class="search-col">
+            <p class="search-col-title">All barangay</p>
+            <ul class="search-col-list">
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== BOOKING CARDS ========== -->
+    <section class="booking-wrapper">
+      <div class="booking-container">
+        <!-- Pending Card -->
+        <div class="booking-card">
+          <div class="booking-card-top">
+            <div class="booking-user">
+              <div class="booking-avatar"></div>
+              <span class="booking-name">Fullname</span>
+            </div>
+            <span class="booking-badge booking-badge--pending">Pending</span>
+          </div>
+          <p class="booking-status-label">Status message</p>
+          <div class="booking-message">Waiting for worker confirmation.</div>
+          <div class="booking-details">
+            <div class="booking-detail-item">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5 10H25M5 10V21.0002C5 22.4004 5 23.1001 5.27248 23.6349C5.51217 24.1053 5.89434 24.4881 6.36475 24.7278C6.899 25 7.59874 25 8.99614 25H21.0039C22.4013 25 23.1 25 23.6342 24.7278C24.1046 24.4881 24.4881 24.1053 24.7278 23.6349C25 23.1006 25 22.4019 25 21.0045V10M5 10V9.00024C5 7.60011 5 6.89953 5.27248 6.36475C5.51217 5.89434 5.89434 5.51217 6.36475 5.27248C6.89953 5 7.60011 5 9.00024 5H10M25 10V8.99614C25 7.59874 25 6.899 24.7278 6.36475C24.4881 5.89434 24.1046 5.51217 23.6342 5.27248C23.0995 5 22.4004 5 21.0002 5H20M20 2.5V5M20 5H10M10 2.5V5"
+                  stroke="#9B9B9B"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>march 10, 2026</span>
+            </div>
+            <div class="booking-detail-item">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M15 8.75V15H21.25M15 26.25C8.7868 26.25 3.75 21.2132 3.75 15C3.75 8.7868 8.7868 3.75 15 3.75C21.2132 3.75 26.25 8.7868 26.25 15C26.25 21.2132 21.2132 26.25 15 26.25Z"
+                  stroke="#9B9B9B"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>3:56 pm</span>
+            </div>
+            <div class="booking-detail-item">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M6.25 12.4036C6.25 18.4683 11.5556 23.4837 13.904 25.4065C14.2401 25.6817 14.4101 25.8209 14.6609 25.8915C14.8561 25.9465 15.1435 25.9465 15.3387 25.8915C15.59 25.8208 15.7588 25.6829 16.0962 25.4067C18.4446 23.4838 23.7499 18.4689 23.7499 12.4041C23.7499 10.109 22.8281 7.90756 21.1871 6.28465C19.5462 4.66174 17.3207 3.75 15.0001 3.75C12.6795 3.75 10.4538 4.66188 8.81282 6.28479C7.17187 7.9077 6.25 10.1084 6.25 12.4036Z"
+                  stroke="#9B9B9B"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12.5 11.25C12.5 12.6307 13.6193 13.75 15 13.75C16.3807 13.75 17.5 12.6307 17.5 11.25C17.5 9.86929 16.3807 8.75 15 8.75C13.6193 8.75 12.5 9.86929 12.5 11.25Z"
+                  stroke="#9B9B9B"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Maco, poblacion</span>
+            </div>
+          </div>
+          <div class="booking-actions">
+            <button class="booking-btn booking-btn--outline view-details-btn">
+              View Details
+            </button>
+            <button class="booking-btn booking-btn--dark">Cancel</button>
+          </div>
+        </div>
+
+        <!-- Cancelled Card -->
+        <div class="booking-card">
+          <div class="booking-card-top">
+            <div class="booking-user">
+              <div class="booking-avatar"></div>
+              <span class="booking-name">Fullname</span>
+            </div>
+            <span class="booking-badge booking-badge--cancelled"
+              >Cancelled</span
+            >
+          </div>
+          <p class="booking-status-label">Status message</p>
+          <div class="booking-message">
+            Cancelled by the worker due to unavailability.
+          </div>
+          <div class="booking-details">
+            <div class="booking-detail-item">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5 10H25M5 10V21.0002C5 22.4004 5 23.1001 5.27248 23.6349C5.51217 24.1053 5.89434 24.4881 6.36475 24.7278C6.899 25 7.59874 25 8.99614 25H21.0039C22.4013 25 23.1 25 23.6342 24.7278C24.1046 24.4881 24.4881 24.1053 24.7278 23.6349C25 23.1006 25 22.4019 25 21.0045V10M5 10V9.00024C5 7.60011 5 6.89953 5.27248 6.36475C5.51217 5.89434 5.89434 5.51217 6.36475 5.27248C6.89953 5 7.60011 5 9.00024 5H10M25 10V8.99614C25 7.59874 25 6.899 24.7278 6.36475C24.4881 5.89434 24.1046 5.51217 23.6342 5.27248C23.0995 5 22.4004 5 21.0002 5H20M20 2.5V5M20 5H10M10 2.5V5"
+                  stroke="#9B9B9B"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>march 10, 2026</span>
+            </div>
+            <div class="booking-detail-item">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M15 8.75V15H21.25M15 26.25C8.7868 26.25 3.75 21.2132 3.75 15C3.75 8.7868 8.7868 3.75 15 3.75C21.2132 3.75 26.25 8.7868 26.25 15C26.25 21.2132 21.2132 26.25 15 26.25Z"
+                  stroke="#9B9B9B"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>3:56 pm</span>
+            </div>
+            <div class="booking-detail-item">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M6.25 12.4036C6.25 18.4683 11.5556 23.4837 13.904 25.4065C14.2401 25.6817 14.4101 25.8209 14.6609 25.8915C14.8561 25.9465 15.1435 25.9465 15.3387 25.8915C15.59 25.8208 15.7588 25.6829 16.0962 25.4067C18.4446 23.4838 23.7499 18.4689 23.7499 12.4041C23.7499 10.109 22.8281 7.90756 21.1871 6.28465C19.5462 4.66174 17.3207 3.75 15.0001 3.75C12.6795 3.75 10.4538 4.66188 8.81282 6.28479C7.17187 7.9077 6.25 10.1084 6.25 12.4036Z"
+                  stroke="#9B9B9B"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12.5 11.25C12.5 12.6307 13.6193 13.75 15 13.75C16.3807 13.75 17.5 12.6307 17.5 11.25C17.5 9.86929 16.3807 8.75 15 8.75C13.6193 8.75 12.5 9.86929 12.5 11.25Z"
+                  stroke="#9B9B9B"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Maco, poblacion</span>
+            </div>
+          </div>
+          <div class="booking-actions">
+            <button class="booking-btn booking-btn--outline view-details-btn">
+              View Details
+            </button>
+          </div>
+        </div>
+
+        <!-- Completed Card -->
+        <div class="booking-card">
+          <div class="booking-card-top">
+            <div class="booking-user">
+              <div class="booking-avatar"></div>
+              <span class="booking-name">Fullname</span>
+            </div>
+            <span class="booking-badge booking-badge--completed"
+              >Completed</span
+            >
+          </div>
+          <p class="booking-status-label">Status message</p>
+          <div class="booking-message">
+            This service has been completed successfully.
+          </div>
+          <div class="booking-details">
+            <div class="booking-detail-item">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5 10H25M5 10V21.0002C5 22.4004 5 23.1001 5.27248 23.6349C5.51217 24.1053 5.89434 24.4881 6.36475 24.7278C6.899 25 7.59874 25 8.99614 25H21.0039C22.4013 25 23.1 25 23.6342 24.7278C24.1046 24.4881 24.4881 24.1053 24.7278 23.6349C25 23.1006 25 22.4019 25 21.0045V10M5 10V9.00024C5 7.60011 5 6.89953 5.27248 6.36475C5.51217 5.89434 5.89434 5.51217 6.36475 5.27248C6.89953 5 7.60011 5 9.00024 5H10M25 10V8.99614C25 7.59874 25 6.899 24.7278 6.36475C24.4881 5.89434 24.1046 5.51217 23.6342 5.27248C23.0995 5 22.4004 5 21.0002 5H20M20 2.5V5M20 5H10M10 2.5V5"
+                  stroke="#9B9B9B"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>march 10, 2026</span>
+            </div>
+            <div class="booking-detail-item">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M15 8.75V15H21.25M15 26.25C8.7868 26.25 3.75 21.2132 3.75 15C3.75 8.7868 8.7868 3.75 15 3.75C21.2132 3.75 26.25 8.7868 26.25 15C26.25 21.2132 21.2132 26.25 15 26.25Z"
+                  stroke="#9B9B9B"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>3:56 pm</span>
+            </div>
+            <div class="booking-detail-item">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M6.25 12.4036C6.25 18.4683 11.5556 23.4837 13.904 25.4065C14.2401 25.6817 14.4101 25.8209 14.6609 25.8915C14.8561 25.9465 15.1435 25.9465 15.3387 25.8915C15.59 25.8208 15.7588 25.6829 16.0962 25.4067C18.4446 23.4838 23.7499 18.4689 23.7499 12.4041C23.7499 10.109 22.8281 7.90756 21.1871 6.28465C19.5462 4.66174 17.3207 3.75 15.0001 3.75C12.6795 3.75 10.4538 4.66188 8.81282 6.28479C7.17187 7.9077 6.25 10.1084 6.25 12.4036Z"
+                  stroke="#9B9B9B"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12.5 11.25C12.5 12.6307 13.6193 13.75 15 13.75C16.3807 13.75 17.5 12.6307 17.5 11.25C17.5 9.86929 16.3807 8.75 15 8.75C13.6193 8.75 12.5 9.86929 12.5 11.25Z"
+                  stroke="#9B9B9B"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Maco, poblacion</span>
+            </div>
+          </div>
+          <div class="booking-actions">
+            <button class="booking-btn booking-btn--outline view-details-btn">
+              View Details
+            </button>
+            <button class="booking-btn booking-btn--dark give-review-btn">
+              Give Review
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== VIEW DETAILS MODAL ========== -->
+    <div class="viewdetails-overlay" id="viewDetailsOverlay">
+      <div class="viewdetails-box">
+        <!-- Close Button -->
+        <button class="viewdetails-close" id="viewDetailsClose">✕</button>
+
+        <!-- Full Name -->
+        <div class="viewdetails-field">
+          <label class="viewdetails-label">Full name</label>
+          <input type="text" class="viewdetails-input" />
+        </div>
+
+        <!-- Services -->
+        <div class="viewdetails-field">
+          <label class="viewdetails-label">Services</label>
+          <input type="text" class="viewdetails-input" />
+        </div>
+
+        <!-- Date & Time -->
+        <div class="viewdetails-field-row">
+          <div class="viewdetails-field">
+            <label class="viewdetails-label">Date</label>
+            <input type="text" class="viewdetails-input" />
+          </div>
+          <div class="viewdetails-field">
+            <label class="viewdetails-label">Time</label>
+            <input type="text" class="viewdetails-input" />
+          </div>
+        </div>
+
+        <!-- Service Details -->
+        <div class="viewdetails-field">
+          <label class="viewdetails-label">Service details</label>
+          <textarea class="viewdetails-textarea"></textarea>
+        </div>
+
+        <!-- Location -->
+        <div class="viewdetails-field">
+          <label class="viewdetails-label">Location</label>
+          <input type="text" class="viewdetails-input" />
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== GIVE REVIEW MODAL ========== -->
+    <div class="review-overlay" id="reviewOverlay">
+      <div class="review-box">
+        <button class="review-close" id="reviewClose">✕</button>
+
+        <div>
+          <h2 class="review-title">Give a Review</h2>
+          <p class="review-subtitle">
+            How was your experience with this service?
+          </p>
+        </div>
+
+        <div class="review-stars" id="reviewStars">
+          <button class="review-star" data-value="1">★</button>
+          <button class="review-star" data-value="2">★</button>
+          <button class="review-star" data-value="3">★</button>
+          <button class="review-star" data-value="4">★</button>
+          <button class="review-star" data-value="5">★</button>
+        </div>
+
+        <div class="review-field">
+          <label class="review-label">Leave a comment</label>
+          <textarea
+            class="review-textarea"
+            placeholder="Tell us about your experience..."
+          ></textarea>
+        </div>
+
+        <!-- Image Upload -->
+        <div class="review-field">
+          <label class="review-label"
+            >Attach a photo
+            <span class="review-optional">(optional)</span></label
+          >
+          <div class="review-upload-area" id="reviewUploadArea">
+            <input
+              type="file"
+              id="reviewImageInput"
+              class="review-image-input"
+              accept="image/*"
+              multiple
+            />
+            <svg
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M12 16V8M8 12L12 8L16 12"
+                stroke="#9B9B9B"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M3 16.5V18C3 19.1046 3.89543 20 5 20H19C20.1046 20 21 19.1046 21 18V16.5"
+                stroke="#9B9B9B"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+            <p class="review-upload-text">
+              Drop your photo here or
+              <span class="review-upload-link">browse</span>
+            </p>
+            <p class="review-upload-hint">PNG, JPG up to 5MB</p>
+          </div>
+          <div class="review-preview-list" id="reviewPreviewList"></div>
+        </div>
+
+        <button class="review-submit">Submit Review</button>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

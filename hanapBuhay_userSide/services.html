@@ -1,0 +1,1653 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services</title>
+    <link rel="stylesheet" href="css/Fonts.css" />
+    <link rel="stylesheet" href="css/components/navbar.css" />
+    <link rel="stylesheet" href="css/components/searchdropdown.css" />
+    <link rel="stylesheet" href="css/components/services-card.css" />
+    <link rel="stylesheet" href="css/components/viewProfile.css" />
+    <link rel="stylesheet" href="css/components/viewReviews.css" />
+  </head>
+  <body style="margin: 0; padding: 0; background-color: #f2f3f4">
+    <nav class="nav-wrapper">
+      <div class="nav-container">
+        <!-- Logo -->
+        <a class="nav-logo" href="home.html">
+          <img src="asset/white-logo.png" alt="Hanapbuhay" />
+        </a>
+
+        <!-- Nav Links — Center -->
+        <ul class="nav-links">
+          <li class="nav-link-item">
+            <a class="nav-link active" href="home.html">Home</a>
+          </li>
+          <li class="nav-link-item">
+            <a class="nav-link" href="booking-status.html">Booking status</a>
+          </li>
+          <li class="nav-link-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+        </ul>
+
+        <!-- Icons — Right -->
+        <div class="nav-icons">
+          <!-- Search -->
+          <a href="#" class="nav-icon-btn" id="searchBtn">
+            <svg
+              width="31"
+              height="30"
+              viewBox="0 0 31 30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M21.6379 21.3L26.0778 25.5M24.6461 14.3C24.6461 19.7124 20.159 24.1 14.6238 24.1C9.08868 24.1 4.60156 19.7124 4.60156 14.3C4.60156 8.88761 9.08868 4.5 14.6238 4.5C20.159 4.5 24.6461 8.88761 24.6461 14.3Z"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </a>
+
+          <!-- Message -->
+          <a href="messages.html" class="nav-icon-btn">
+            <svg
+              width="31"
+              height="30"
+              viewBox="0 0 31 30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9.58796 15.1057V15M15.34 15.1057V15M21.092 15.1057V15M26.844 15C26.844 16.6172 26.4951 18.1547 25.8668 19.5445L26.8462 26.2489L20.9709 24.8125C19.3064 25.7279 17.3856 26.25 15.34 26.25C8.98648 26.25 3.83594 21.2132 3.83594 15C3.83594 8.7868 8.98648 3.75 15.34 3.75C21.6935 3.75 26.844 8.7868 26.844 15Z"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+
+          <!-- Profile -->
+          <a href="profile.html" class="nav-icon-btn">
+            <svg
+              width="31"
+              height="30"
+              viewBox="0 0 31 30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M26.077 25.75L26.0774 21.2504C26.0776 18.765 24.0172 16.75 21.4754 16.75H9.20413C6.66269 16.75 4.60237 18.7644 4.60208 21.2495L4.60156 25.75M19.9417 7.5C19.9417 9.98528 17.8813 12 15.3397 12C12.798 12 10.7376 9.98528 10.7376 7.5C10.7376 5.01472 12.798 3 15.3397 3C17.8813 3 19.9417 5.01472 19.9417 7.5Z"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ========== SEARCH DROPDOWN ========== -->
+    <div class="search-wrapper" id="searchDropdown">
+      <div class="search-container">
+        <!-- Search Input -->
+        <div class="search-input-wrap">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 31 30"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M21.6379 21.3L26.0778 25.5M24.6461 14.3C24.6461 19.7124 20.159 24.1 14.6238 24.1C9.08868 24.1 4.60156 19.7124 4.60156 14.3C4.60156 8.88761 9.08868 4.5 14.6238 4.5C20.159 4.5 24.6461 8.88761 24.6461 14.3Z"
+              stroke="#888"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+          </svg>
+          <input type="text" class="search-input" placeholder="Search" />
+        </div>
+
+        <hr class="search-divider" />
+
+        <!-- Search Columns -->
+        <div class="search-columns">
+          <div class="search-col search-col-border">
+            <p class="search-col-title">Popular services</p>
+            <ul class="search-col-list">
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+            </ul>
+          </div>
+
+          <div class="search-col">
+            <p class="search-col-title">All services</p>
+            <ul class="search-col-list">
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+            </ul>
+          </div>
+
+          <div class="search-col">
+            <p class="search-col-title">All cities</p>
+            <ul class="search-col-list">
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+            </ul>
+          </div>
+
+          <div class="search-col">
+            <p class="search-col-title">All barangay</p>
+            <ul class="search-col-list">
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== SERVICES CARDS ========== -->
+    <section class="services-wrapper">
+      <div class="services-container">
+        <!-- Card 1 -->
+        <div class="services-card">
+          <div class="services-card-top">
+            <div class="services-avatar"></div>
+            <span class="services-name">Fullname</span>
+          </div>
+          <div class="services-card-info">
+            <h2 class="services-title">Services</h2>
+            <p class="services-location">Location</p>
+          </div>
+          <hr class="services-divider" />
+          <div>
+            <p class="services-ratings-label">Service Ratings</p>
+            <div class="services-ratings-box">
+              <div class="services-ratings-left">
+                <div class="services-score">
+                  <span class="services-score-number">4.8</span>
+                  <span class="services-score-outof">out of 5</span>
+                </div>
+                <div class="services-stars">
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star">★</span>
+                  <span class="services-star">★</span>
+                </div>
+              </div>
+              <button class="services-view-reviews">View Reviews</button>
+            </div>
+          </div>
+          <div class="services-actions">
+            <button
+              class="services-btn services-btn--outline"
+              data-action="view-profile"
+            >
+              View Profile
+            </button>
+            <button class="services-btn services-btn--fill">Book now</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="services-card">
+          <div class="services-card-top">
+            <div class="services-avatar"></div>
+            <span class="services-name">Fullname</span>
+          </div>
+          <div class="services-card-info">
+            <h2 class="services-title">Services</h2>
+            <p class="services-location">Location</p>
+          </div>
+          <hr class="services-divider" />
+          <div>
+            <p class="services-ratings-label">Service Ratings</p>
+            <div class="services-ratings-box">
+              <div class="services-ratings-left">
+                <div class="services-score">
+                  <span class="services-score-number">4.8</span>
+                  <span class="services-score-outof">out of 5</span>
+                </div>
+                <div class="services-stars">
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star">★</span>
+                  <span class="services-star">★</span>
+                </div>
+              </div>
+              <button class="services-view-reviews">View Reviews</button>
+            </div>
+          </div>
+          <div class="services-actions">
+            <button
+              class="services-btn services-btn--outline"
+              data-action="view-profile"
+            >
+              View Profile
+            </button>
+            <button class="services-btn services-btn--fill">Book now</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="services-card">
+          <div class="services-card-top">
+            <div class="services-avatar"></div>
+            <span class="services-name">Fullname</span>
+          </div>
+          <div class="services-card-info">
+            <h2 class="services-title">Services</h2>
+            <p class="services-location">Location</p>
+          </div>
+          <hr class="services-divider" />
+          <div>
+            <p class="services-ratings-label">Service Ratings</p>
+            <div class="services-ratings-box">
+              <div class="services-ratings-left">
+                <div class="services-score">
+                  <span class="services-score-number">4.8</span>
+                  <span class="services-score-outof">out of 5</span>
+                </div>
+                <div class="services-stars">
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star">★</span>
+                  <span class="services-star">★</span>
+                </div>
+              </div>
+              <button class="services-view-reviews">View Reviews</button>
+            </div>
+          </div>
+          <div class="services-actions">
+            <button
+              class="services-btn services-btn--outline"
+              data-action="view-profile"
+            >
+              View Profile
+            </button>
+            <button
+              class="services-btn services-btn--fill"
+              data-action="book-now"
+            >
+              Book now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-container">
+        <!-- Card 1 -->
+        <div class="services-card">
+          <div class="services-card-top">
+            <div class="services-avatar"></div>
+            <span class="services-name">Fullname</span>
+          </div>
+          <div class="services-card-info">
+            <h2 class="services-title">Services</h2>
+            <p class="services-location">Location</p>
+          </div>
+          <hr class="services-divider" />
+          <div>
+            <p class="services-ratings-label">Service Ratings</p>
+            <div class="services-ratings-box">
+              <div class="services-ratings-left">
+                <div class="services-score">
+                  <span class="services-score-number">4.8</span>
+                  <span class="services-score-outof">out of 5</span>
+                </div>
+                <div class="services-stars">
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star">★</span>
+                  <span class="services-star">★</span>
+                </div>
+              </div>
+              <button class="services-view-reviews">View Reviews</button>
+            </div>
+          </div>
+          <div class="services-actions">
+            <button
+              class="services-btn services-btn--outline"
+              data-action="view-profile"
+            >
+              View Profile
+            </button>
+            <button class="services-btn services-btn--fill">Book now</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="services-card">
+          <div class="services-card-top">
+            <div class="services-avatar"></div>
+            <span class="services-name">Fullname</span>
+          </div>
+          <div class="services-card-info">
+            <h2 class="services-title">Services</h2>
+            <p class="services-location">Location</p>
+          </div>
+          <hr class="services-divider" />
+          <div>
+            <p class="services-ratings-label">Service Ratings</p>
+            <div class="services-ratings-box">
+              <div class="services-ratings-left">
+                <div class="services-score">
+                  <span class="services-score-number">4.8</span>
+                  <span class="services-score-outof">out of 5</span>
+                </div>
+                <div class="services-stars">
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star">★</span>
+                  <span class="services-star">★</span>
+                </div>
+              </div>
+              <button class="services-view-reviews">View Reviews</button>
+            </div>
+          </div>
+          <div class="services-actions">
+            <button
+              class="services-btn services-btn--outline"
+              data-action="view-profile"
+            >
+              View Profile
+            </button>
+            <button class="services-btn services-btn--fill">Book now</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="services-card">
+          <div class="services-card-top">
+            <div class="services-avatar"></div>
+            <span class="services-name">Fullname</span>
+          </div>
+          <div class="services-card-info">
+            <h2 class="services-title">Services</h2>
+            <p class="services-location">Location</p>
+          </div>
+          <hr class="services-divider" />
+          <div>
+            <p class="services-ratings-label">Service Ratings</p>
+            <div class="services-ratings-box">
+              <div class="services-ratings-left">
+                <div class="services-score">
+                  <span class="services-score-number">4.8</span>
+                  <span class="services-score-outof">out of 5</span>
+                </div>
+                <div class="services-stars">
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star">★</span>
+                  <span class="services-star">★</span>
+                </div>
+              </div>
+              <button class="services-view-reviews">View Reviews</button>
+            </div>
+          </div>
+          <div class="services-actions">
+            <button
+              class="services-btn services-btn--outline"
+              data-action="view-profile"
+            >
+              View Profile
+            </button>
+            <button
+              class="services-btn services-btn--fill"
+              data-action="book-now"
+            >
+              Book now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-container">
+        <!-- Card 1 -->
+        <div class="services-card">
+          <div class="services-card-top">
+            <div class="services-avatar"></div>
+            <span class="services-name">Fullname</span>
+          </div>
+          <div class="services-card-info">
+            <h2 class="services-title">Services</h2>
+            <p class="services-location">Location</p>
+          </div>
+          <hr class="services-divider" />
+          <div>
+            <p class="services-ratings-label">Service Ratings</p>
+            <div class="services-ratings-box">
+              <div class="services-ratings-left">
+                <div class="services-score">
+                  <span class="services-score-number">4.8</span>
+                  <span class="services-score-outof">out of 5</span>
+                </div>
+                <div class="services-stars">
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star">★</span>
+                  <span class="services-star">★</span>
+                </div>
+              </div>
+              <button class="services-view-reviews">View Reviews</button>
+            </div>
+          </div>
+          <div class="services-actions">
+            <button
+              class="services-btn services-btn--outline"
+              data-action="view-profile"
+            >
+              View Profile
+            </button>
+            <button class="services-btn services-btn--fill">Book now</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="services-card">
+          <div class="services-card-top">
+            <div class="services-avatar"></div>
+            <span class="services-name">Fullname</span>
+          </div>
+          <div class="services-card-info">
+            <h2 class="services-title">Services</h2>
+            <p class="services-location">Location</p>
+          </div>
+          <hr class="services-divider" />
+          <div>
+            <p class="services-ratings-label">Service Ratings</p>
+            <div class="services-ratings-box">
+              <div class="services-ratings-left">
+                <div class="services-score">
+                  <span class="services-score-number">4.8</span>
+                  <span class="services-score-outof">out of 5</span>
+                </div>
+                <div class="services-stars">
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star">★</span>
+                  <span class="services-star">★</span>
+                </div>
+              </div>
+              <button class="services-view-reviews">View Reviews</button>
+            </div>
+          </div>
+          <div class="services-actions">
+            <button
+              class="services-btn services-btn--outline"
+              data-action="view-profile"
+            >
+              View Profile
+            </button>
+            <button class="services-btn services-btn--fill">Book now</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="services-card">
+          <div class="services-card-top">
+            <div class="services-avatar"></div>
+            <span class="services-name">Fullname</span>
+          </div>
+          <div class="services-card-info">
+            <h2 class="services-title">Services</h2>
+            <p class="services-location">Location</p>
+          </div>
+          <hr class="services-divider" />
+          <div>
+            <p class="services-ratings-label">Service Ratings</p>
+            <div class="services-ratings-box">
+              <div class="services-ratings-left">
+                <div class="services-score">
+                  <span class="services-score-number">4.8</span>
+                  <span class="services-score-outof">out of 5</span>
+                </div>
+                <div class="services-stars">
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star filled">★</span>
+                  <span class="services-star">★</span>
+                  <span class="services-star">★</span>
+                </div>
+              </div>
+              <button class="services-view-reviews">View Reviews</button>
+            </div>
+          </div>
+          <div class="services-actions">
+            <button
+              class="services-btn services-btn--outline"
+              data-action="view-profile"
+            >
+              View Profile
+            </button>
+            <button
+              class="services-btn services-btn--fill"
+              data-action="book-now"
+            >
+              Book now
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- View Profile Modal -->
+    <!-- ========== VIEW PROFILE MODAL ========== -->
+    <div class="viewprofile-overlay" id="viewProfileModal">
+      <div class="viewprofile-box">
+        <!-- Close Button -->
+        <button
+          class="viewprofile-close"
+          id="closeProfileModal"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+
+        <!-- Left Panel -->
+        <div class="viewprofile-left">
+          <!-- Avatar -->
+          <div class="viewprofile-avatar-wrap">
+            <div class="viewprofile-avatar"></div>
+          </div>
+
+          <h2 class="viewprofile-name">Fullname</h2>
+          <p class="viewprofile-location">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="13"
+              height="13"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            Davao de Oro, Maco
+          </p>
+
+          <div class="viewprofile-actions">
+            <button class="viewprofile-btn viewprofile-btn--dark">
+              Book now
+            </button>
+            <button class="viewprofile-btn viewprofile-btn--outline">
+              Message
+            </button>
+          </div>
+
+          <div class="viewprofile-section">
+            <h3 class="viewprofile-section-title">Bio</h3>
+            <p class="viewprofile-section-text">
+              Skilled electrician with experience in residential and commercial
+              wiring, repairs, and maintenance. Dedicated to safe, reliable, and
+              high-quality electrical solutions.
+            </p>
+          </div>
+
+          <div class="viewprofile-section">
+            <h3 class="viewprofile-section-title">Service</h3>
+            <ul class="viewprofile-service-list">
+              <li>Plumbing</li>
+            </ul>
+          </div>
+
+          <div class="viewprofile-section">
+            <h3 class="viewprofile-section-title">Availability</h3>
+          </div>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="viewprofile-right">
+          <h3 class="viewprofile-work-title">Completed work</h3>
+
+          <div class="viewprofile-gallery">
+            <!-- Work card 1 -->
+            <div class="viewprofile-work-card">
+              <svg
+                class="viewprofile-work-img"
+                viewBox="0 0 400 155"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="400" height="155" fill="#dde3ea" />
+                <rect width="400" height="90" fill="#c5d5e8" />
+                <polygon points="0,90 60,40 120,90" fill="#a0b4c8" />
+                <polygon points="80,90 160,30 240,90" fill="#8fa3b8" />
+                <polygon points="200,90 290,45 380,90" fill="#a0b4c8" />
+                <rect y="90" width="400" height="65" fill="#c8d4bc" />
+                <rect x="20" y="40" width="45" height="55" fill="#b0bec5" />
+                <rect x="25" y="45" width="8" height="10" fill="#90a4ae" />
+                <rect x="38" y="45" width="8" height="10" fill="#90a4ae" />
+                <rect x="25" y="62" width="8" height="10" fill="#90a4ae" />
+                <rect x="38" y="62" width="8" height="10" fill="#90a4ae" />
+                <rect x="150" y="25" width="55" height="70" fill="#b0bec5" />
+                <rect x="155" y="30" width="9" height="12" fill="#90a4ae" />
+                <rect x="170" y="30" width="9" height="12" fill="#90a4ae" />
+                <rect x="185" y="30" width="9" height="12" fill="#90a4ae" />
+                <rect x="155" y="50" width="9" height="12" fill="#90a4ae" />
+                <rect x="170" y="50" width="9" height="12" fill="#90a4ae" />
+                <rect x="185" y="50" width="9" height="12" fill="#90a4ae" />
+                <line
+                  x1="260"
+                  y1="90"
+                  x2="260"
+                  y2="10"
+                  stroke="#d4a017"
+                  stroke-width="4"
+                />
+                <line
+                  x1="220"
+                  y1="14"
+                  x2="310"
+                  y2="14"
+                  stroke="#d4a017"
+                  stroke-width="3"
+                />
+                <line
+                  x1="260"
+                  y1="14"
+                  x2="308"
+                  y2="30"
+                  stroke="#999"
+                  stroke-width="1.5"
+                />
+                <rect
+                  x="300"
+                  y="100"
+                  width="60"
+                  height="28"
+                  rx="3"
+                  fill="#d4a017"
+                />
+                <rect
+                  x="310"
+                  y="92"
+                  width="28"
+                  height="18"
+                  rx="2"
+                  fill="#b8860b"
+                />
+                <circle cx="312" cy="130" r="8" fill="#444" />
+                <circle cx="312" cy="130" r="4" fill="#777" />
+                <circle cx="348" cy="130" r="8" fill="#444" />
+                <circle cx="348" cy="130" r="4" fill="#777" />
+                <circle cx="14" cy="14" r="6" fill="rgba(255,255,255,0.7)" />
+              </svg>
+            </div>
+
+            <!-- Work card 2 -->
+            <div class="viewprofile-work-card">
+              <svg
+                class="viewprofile-work-img"
+                viewBox="0 0 400 155"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="400" height="155" fill="#dde3ea" />
+                <rect width="400" height="90" fill="#b8cfe0" />
+                <ellipse
+                  cx="80"
+                  cy="25"
+                  rx="35"
+                  ry="16"
+                  fill="white"
+                  opacity="0.8"
+                />
+                <ellipse
+                  cx="110"
+                  cy="20"
+                  rx="28"
+                  ry="14"
+                  fill="white"
+                  opacity="0.8"
+                />
+                <ellipse
+                  cx="300"
+                  cy="30"
+                  rx="30"
+                  ry="13"
+                  fill="white"
+                  opacity="0.75"
+                />
+                <ellipse
+                  cx="325"
+                  cy="25"
+                  rx="22"
+                  ry="12"
+                  fill="white"
+                  opacity="0.75"
+                />
+                <rect y="90" width="400" height="65" fill="#c0cdb5" />
+                <rect x="280" y="20" width="60" height="75" fill="#aab8c2" />
+                <rect x="286" y="26" width="10" height="13" fill="#8fa4b0" />
+                <rect x="302" y="26" width="10" height="13" fill="#8fa4b0" />
+                <rect x="318" y="26" width="10" height="13" fill="#8fa4b0" />
+                <rect x="286" y="47" width="10" height="13" fill="#8fa4b0" />
+                <rect x="302" y="47" width="10" height="13" fill="#8fa4b0" />
+                <rect x="318" y="47" width="10" height="13" fill="#8fa4b0" />
+                <rect x="286" y="68" width="10" height="13" fill="#8fa4b0" />
+                <rect x="302" y="68" width="10" height="13" fill="#8fa4b0" />
+                <line
+                  x1="180"
+                  y1="90"
+                  x2="180"
+                  y2="8"
+                  stroke="#e6b800"
+                  stroke-width="4"
+                />
+                <line
+                  x1="130"
+                  y1="12"
+                  x2="240"
+                  y2="12"
+                  stroke="#e6b800"
+                  stroke-width="3"
+                />
+                <line
+                  x1="180"
+                  y1="12"
+                  x2="238"
+                  y2="28"
+                  stroke="#aaa"
+                  stroke-width="1.5"
+                />
+                <rect
+                  x="40"
+                  y="105"
+                  width="70"
+                  height="30"
+                  rx="4"
+                  fill="#d4a017"
+                />
+                <rect
+                  x="50"
+                  y="95"
+                  width="35"
+                  height="20"
+                  rx="3"
+                  fill="#b8860b"
+                />
+                <line
+                  x1="85"
+                  y1="100"
+                  x2="115"
+                  y2="78"
+                  stroke="#b8860b"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                />
+                <line
+                  x1="115"
+                  y1="78"
+                  x2="130"
+                  y2="95"
+                  stroke="#b8860b"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                />
+                <rect x="126" y="93" width="18" height="8" rx="2" fill="#888" />
+                <circle cx="55" cy="137" r="8" fill="#333" />
+                <circle cx="55" cy="137" r="4" fill="#666" />
+                <circle cx="100" cy="137" r="8" fill="#333" />
+                <circle cx="100" cy="137" r="4" fill="#666" />
+                <circle cx="14" cy="14" r="6" fill="rgba(255,255,255,0.7)" />
+              </svg>
+            </div>
+
+            <!-- Work card 3 -->
+            <div class="viewprofile-work-card">
+              <svg
+                class="viewprofile-work-img"
+                viewBox="0 0 400 155"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="400" height="155" fill="#dde3ea" />
+                <rect width="400" height="90" fill="#c2d8ec" />
+                <circle cx="360" cy="28" r="18" fill="#f5d060" opacity="0.9" />
+                <polygon points="0,90 80,35 160,90" fill="#9aafbf" />
+                <polygon points="100,90 200,25 300,90" fill="#86a0b2" />
+                <polygon points="240,90 330,50 400,90" fill="#9aafbf" />
+                <rect y="90" width="400" height="65" fill="#bfcdb5" />
+                <rect x="155" y="90" width="90" height="65" fill="#b0b8b0" />
+                <rect
+                  x="196"
+                  y="95"
+                  width="8"
+                  height="15"
+                  fill="#ddd"
+                  opacity="0.6"
+                />
+                <rect
+                  x="196"
+                  y="118"
+                  width="8"
+                  height="15"
+                  fill="#ddd"
+                  opacity="0.6"
+                />
+                <rect x="30" y="35" width="50" height="58" fill="#aabbc6" />
+                <rect x="36" y="42" width="9" height="11" fill="#8fa4b0" />
+                <rect x="51" y="42" width="9" height="11" fill="#8fa4b0" />
+                <rect x="36" y="60" width="9" height="11" fill="#8fa4b0" />
+                <rect x="51" y="60" width="9" height="11" fill="#8fa4b0" />
+                <rect x="310" y="45" width="65" height="48" fill="#aabbc6" />
+                <rect x="316" y="51" width="10" height="12" fill="#8fa4b0" />
+                <rect x="332" y="51" width="10" height="12" fill="#8fa4b0" />
+                <rect x="348" y="51" width="10" height="12" fill="#8fa4b0" />
+                <rect x="316" y="70" width="10" height="12" fill="#8fa4b0" />
+                <rect x="332" y="70" width="10" height="12" fill="#8fa4b0" />
+                <line
+                  x1="210"
+                  y1="90"
+                  x2="210"
+                  y2="5"
+                  stroke="#e6b800"
+                  stroke-width="4"
+                />
+                <line
+                  x1="155"
+                  y1="9"
+                  x2="265"
+                  y2="9"
+                  stroke="#e6b800"
+                  stroke-width="3"
+                />
+                <line
+                  x1="210"
+                  y1="9"
+                  x2="263"
+                  y2="25"
+                  stroke="#aaa"
+                  stroke-width="1.5"
+                />
+                <rect
+                  x="80"
+                  y="102"
+                  width="65"
+                  height="28"
+                  rx="3"
+                  fill="#d4a017"
+                />
+                <rect
+                  x="90"
+                  y="94"
+                  width="30"
+                  height="18"
+                  rx="2"
+                  fill="#b8860b"
+                />
+                <rect
+                  x="115"
+                  y="100"
+                  width="30"
+                  height="18"
+                  rx="1"
+                  fill="#c9960a"
+                />
+                <circle cx="92" cy="132" r="8" fill="#333" />
+                <circle cx="92" cy="132" r="4" fill="#666" />
+                <circle cx="134" cy="132" r="8" fill="#333" />
+                <circle cx="134" cy="132" r="4" fill="#666" />
+                <circle cx="14" cy="14" r="6" fill="rgba(255,255,255,0.7)" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== VIEW REVIEWS MODAL ========== -->
+    <div class="reviews-overlay" id="viewReviewsModal">
+      <div class="reviews-box">
+        <!-- Close Button -->
+        <button
+          class="reviews-close"
+          id="closeReviewsModal"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+
+        <!-- Rating Summary Banner -->
+        <div class="reviews-summary">
+          <div class="reviews-summary-score">
+            <span class="reviews-big-number">4.8</span>
+            <span class="reviews-out-of">out of 5</span>
+          </div>
+          <div class="reviews-summary-stars">
+            <span class="reviews-star filled">★</span>
+            <span class="reviews-star filled">★</span>
+            <span class="reviews-star filled">★</span>
+            <span class="reviews-star">★</span>
+            <span class="reviews-star">★</span>
+          </div>
+          <div class="reviews-filters">
+            <button class="reviews-filter-btn active">All</button>
+            <button class="reviews-filter-btn">5 star(100)</button>
+            <button class="reviews-filter-btn">4 star(100)</button>
+            <button class="reviews-filter-btn">3 star(100)</button>
+            <button class="reviews-filter-btn">2 star(100)</button>
+            <button class="reviews-filter-btn">1 star(100)</button>
+          </div>
+        </div>
+
+        <!-- Reviews List -->
+        <div class="reviews-list">
+          <!-- Review Item 1 -->
+          <div class="review-item">
+            <div class="review-header">
+              <div class="review-avatar"></div>
+              <div class="review-meta">
+                <span class="review-name">Fullname</span>
+                <div class="review-stars">
+                  <span class="reviews-star filled">★</span>
+                  <span class="reviews-star filled">★</span>
+                  <span class="reviews-star filled">★</span>
+                  <span class="reviews-star">★</span>
+                  <span class="reviews-star">★</span>
+                </div>
+              </div>
+            </div>
+            <p class="review-text">
+              Great work! The quality is excellent and the attention to detail
+              really shows. Highly recommended.
+            </p>
+            <div class="review-images">
+              <!-- Image 1 — Worker illustration -->
+              <div class="review-img-card">
+                <svg
+                  viewBox="0 0 260 160"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="review-img"
+                >
+                  <rect width="260" height="160" fill="#e0e4e8" />
+                  <!-- Sky -->
+                  <rect width="260" height="95" fill="#b8c8d4" />
+                  <!-- Buildings background -->
+                  <rect x="0" y="30" width="30" height="68" fill="#888ea0" />
+                  <rect x="5" y="35" width="6" height="8" fill="#6a707e" />
+                  <rect x="15" y="35" width="6" height="8" fill="#6a707e" />
+                  <rect x="5" y="50" width="6" height="8" fill="#6a707e" />
+                  <rect x="15" y="50" width="6" height="8" fill="#6a707e" />
+                  <rect x="5" y="65" width="6" height="8" fill="#6a707e" />
+                  <rect x="15" y="65" width="6" height="8" fill="#6a707e" />
+                  <rect x="32" y="15" width="40" height="83" fill="#9aa0b0" />
+                  <rect x="37" y="20" width="7" height="9" fill="#7a8090" />
+                  <rect x="50" y="20" width="7" height="9" fill="#7a8090" />
+                  <rect x="37" y="36" width="7" height="9" fill="#7a8090" />
+                  <rect x="50" y="36" width="7" height="9" fill="#7a8090" />
+                  <rect x="37" y="52" width="7" height="9" fill="#7a8090" />
+                  <rect x="50" y="52" width="7" height="9" fill="#7a8090" />
+                  <rect x="37" y="68" width="7" height="9" fill="#7a8090" />
+                  <rect x="50" y="68" width="7" height="9" fill="#7a8090" />
+                  <rect x="180" y="20" width="35" height="78" fill="#888ea0" />
+                  <rect x="185" y="26" width="7" height="9" fill="#6a707e" />
+                  <rect x="198" y="26" width="7" height="9" fill="#6a707e" />
+                  <rect x="185" y="42" width="7" height="9" fill="#6a707e" />
+                  <rect x="198" y="42" width="7" height="9" fill="#6a707e" />
+                  <rect x="185" y="58" width="7" height="9" fill="#6a707e" />
+                  <rect x="198" y="58" width="7" height="9" fill="#6a707e" />
+                  <rect x="220" y="10" width="40" height="88" fill="#9aa0b0" />
+                  <rect x="225" y="16" width="7" height="9" fill="#7a8090" />
+                  <rect x="238" y="16" width="7" height="9" fill="#7a8090" />
+                  <rect x="225" y="32" width="7" height="9" fill="#7a8090" />
+                  <rect x="238" y="32" width="7" height="9" fill="#7a8090" />
+                  <rect x="225" y="48" width="7" height="9" fill="#7a8090" />
+                  <rect x="238" y="48" width="7" height="9" fill="#7a8090" />
+                  <!-- Ground -->
+                  <rect y="95" width="260" height="65" fill="#c8ccd0" />
+                  <!-- Road barrier -->
+                  <rect
+                    x="90"
+                    y="108"
+                    width="80"
+                    height="14"
+                    rx="2"
+                    fill="#e8e8e8"
+                  />
+                  <rect x="90" y="108" width="12" height="14" fill="#e05a28" />
+                  <rect x="114" y="108" width="12" height="14" fill="#e05a28" />
+                  <rect x="138" y="108" width="12" height="14" fill="#e05a28" />
+                  <rect x="162" y="108" width="8" height="14" fill="#e05a28" />
+                  <!-- Worker body -->
+                  <rect
+                    x="115"
+                    y="75"
+                    width="28"
+                    height="38"
+                    rx="3"
+                    fill="#f0c040"
+                  />
+                  <!-- Worker vest stripes -->
+                  <rect
+                    x="118"
+                    y="80"
+                    width="4"
+                    height="28"
+                    fill="#e05a28"
+                    opacity="0.7"
+                  />
+                  <rect
+                    x="135"
+                    y="80"
+                    width="4"
+                    height="28"
+                    fill="#e05a28"
+                    opacity="0.7"
+                  />
+                  <!-- Worker head -->
+                  <circle cx="129" cy="68" r="12" fill="#d4956a" />
+                  <!-- Hard hat -->
+                  <ellipse cx="129" cy="60" rx="14" ry="7" fill="#f0c040" />
+                  <rect
+                    x="115"
+                    y="58"
+                    width="28"
+                    height="5"
+                    rx="2"
+                    fill="#f0c040"
+                  />
+                  <!-- Worker arm pointing -->
+                  <line
+                    x1="143"
+                    y1="88"
+                    x2="165"
+                    y2="80"
+                    stroke="#d4956a"
+                    stroke-width="5"
+                    stroke-linecap="round"
+                  />
+                  <!-- Worker legs -->
+                  <rect
+                    x="116"
+                    y="110"
+                    width="10"
+                    height="20"
+                    rx="2"
+                    fill="#444"
+                  />
+                  <rect
+                    x="132"
+                    y="110"
+                    width="10"
+                    height="20"
+                    rx="2"
+                    fill="#444"
+                  />
+                  <!-- Traffic cones -->
+                  <polygon points="80,130 90,95 100,130" fill="#e05a28" />
+                  <line
+                    x1="80"
+                    y1="130"
+                    x2="100"
+                    y2="130"
+                    stroke="#e05a28"
+                    stroke-width="3"
+                  />
+                  <rect
+                    x="82"
+                    y="107"
+                    width="16"
+                    height="3"
+                    fill="white"
+                    opacity="0.6"
+                  />
+                  <polygon points="168,130 178,95 188,130" fill="#e05a28" />
+                  <line
+                    x1="168"
+                    y1="130"
+                    x2="188"
+                    y2="130"
+                    stroke="#e05a28"
+                    stroke-width="3"
+                  />
+                  <rect
+                    x="170"
+                    y="107"
+                    width="16"
+                    height="3"
+                    fill="white"
+                    opacity="0.6"
+                  />
+                  <polygon points="196,130 204,100 212,130" fill="#e05a28" />
+                  <line
+                    x1="196"
+                    y1="130"
+                    x2="212"
+                    y2="130"
+                    stroke="#e05a28"
+                    stroke-width="2"
+                  />
+                </svg>
+              </div>
+              <!-- Image 2 — Construction site -->
+              <div class="review-img-card">
+                <svg
+                  viewBox="0 0 260 160"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="review-img"
+                >
+                  <rect width="260" height="160" fill="#dde3ea" />
+                  <rect width="260" height="95" fill="#c5d5e8" />
+                  <polygon points="0,95 40,50 80,95" fill="#a0b4c8" />
+                  <polygon points="55,95 110,28 165,95" fill="#8fa3b8" />
+                  <polygon points="130,95 195,42 260,95" fill="#a0b4c8" />
+                  <rect y="95" width="260" height="65" fill="#c8d4bc" />
+                  <rect x="10" y="42" width="32" height="56" fill="#b0bec5" />
+                  <rect x="14" y="47" width="6" height="8" fill="#90a4ae" />
+                  <rect x="24" y="47" width="6" height="8" fill="#90a4ae" />
+                  <rect x="14" y="62" width="6" height="8" fill="#90a4ae" />
+                  <rect x="24" y="62" width="6" height="8" fill="#90a4ae" />
+                  <rect x="95" y="22" width="40" height="76" fill="#b0bec5" />
+                  <rect x="100" y="28" width="7" height="9" fill="#90a4ae" />
+                  <rect x="113" y="28" width="7" height="9" fill="#90a4ae" />
+                  <rect x="126" y="28" width="7" height="9" fill="#90a4ae" />
+                  <rect x="100" y="45" width="7" height="9" fill="#90a4ae" />
+                  <rect x="113" y="45" width="7" height="9" fill="#90a4ae" />
+                  <rect x="126" y="45" width="7" height="9" fill="#90a4ae" />
+                  <!-- Crane -->
+                  <line
+                    x1="175"
+                    y1="95"
+                    x2="175"
+                    y2="8"
+                    stroke="#d4a017"
+                    stroke-width="3"
+                  />
+                  <line
+                    x1="145"
+                    y1="12"
+                    x2="215"
+                    y2="12"
+                    stroke="#d4a017"
+                    stroke-width="2.5"
+                  />
+                  <line
+                    x1="175"
+                    y1="12"
+                    x2="213"
+                    y2="25"
+                    stroke="#999"
+                    stroke-width="1.5"
+                  />
+                  <!-- Truck -->
+                  <rect
+                    x="188"
+                    y="105"
+                    width="45"
+                    height="22"
+                    rx="2"
+                    fill="#d4a017"
+                  />
+                  <rect
+                    x="196"
+                    y="97"
+                    width="20"
+                    height="16"
+                    rx="2"
+                    fill="#b8860b"
+                  />
+                  <circle cx="198" cy="129" r="7" fill="#444" />
+                  <circle cx="198" cy="129" r="3" fill="#777" />
+                  <circle cx="226" cy="129" r="7" fill="#444" />
+                  <circle cx="226" cy="129" r="3" fill="#777" />
+                  <circle cx="10" cy="10" r="5" fill="rgba(255,255,255,0.7)" />
+                </svg>
+              </div>
+              <!-- Image 3 — Construction site 2 -->
+              <div class="review-img-card">
+                <svg
+                  viewBox="0 0 260 160"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="review-img"
+                >
+                  <rect width="260" height="160" fill="#dde3ea" />
+                  <rect width="260" height="95" fill="#b8cfe0" />
+                  <ellipse
+                    cx="50"
+                    cy="22"
+                    rx="28"
+                    ry="13"
+                    fill="white"
+                    opacity="0.8"
+                  />
+                  <ellipse
+                    cx="75"
+                    cy="17"
+                    rx="22"
+                    ry="11"
+                    fill="white"
+                    opacity="0.8"
+                  />
+                  <ellipse
+                    cx="195"
+                    cy="26"
+                    rx="25"
+                    ry="11"
+                    fill="white"
+                    opacity="0.75"
+                  />
+                  <rect y="95" width="260" height="65" fill="#c0cdb5" />
+                  <rect x="180" y="18" width="48" height="80" fill="#aab8c2" />
+                  <rect x="186" y="24" width="8" height="10" fill="#8fa4b0" />
+                  <rect x="200" y="24" width="8" height="10" fill="#8fa4b0" />
+                  <rect x="214" y="24" width="8" height="10" fill="#8fa4b0" />
+                  <rect x="186" y="42" width="8" height="10" fill="#8fa4b0" />
+                  <rect x="200" y="42" width="8" height="10" fill="#8fa4b0" />
+                  <rect x="214" y="42" width="8" height="10" fill="#8fa4b0" />
+                  <rect x="186" y="60" width="8" height="10" fill="#8fa4b0" />
+                  <rect x="200" y="60" width="8" height="10" fill="#8fa4b0" />
+                  <!-- Crane -->
+                  <line
+                    x1="115"
+                    y1="95"
+                    x2="115"
+                    y2="6"
+                    stroke="#e6b800"
+                    stroke-width="3"
+                  />
+                  <line
+                    x1="80"
+                    y1="10"
+                    x2="158"
+                    y2="10"
+                    stroke="#e6b800"
+                    stroke-width="2.5"
+                  />
+                  <line
+                    x1="115"
+                    y1="10"
+                    x2="156"
+                    y2="22"
+                    stroke="#aaa"
+                    stroke-width="1.5"
+                  />
+                  <!-- Excavator -->
+                  <rect
+                    x="25"
+                    y="108"
+                    width="55"
+                    height="25"
+                    rx="3"
+                    fill="#d4a017"
+                  />
+                  <rect
+                    x="32"
+                    y="98"
+                    width="28"
+                    height="16"
+                    rx="2"
+                    fill="#b8860b"
+                  />
+                  <line
+                    x1="60"
+                    y1="102"
+                    x2="82"
+                    y2="82"
+                    stroke="#b8860b"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                  />
+                  <line
+                    x1="82"
+                    y1="82"
+                    x2="95"
+                    y2="96"
+                    stroke="#b8860b"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  />
+                  <rect
+                    x="91"
+                    y="94"
+                    width="14"
+                    height="7"
+                    rx="2"
+                    fill="#888"
+                  />
+                  <circle cx="35" cy="135" r="7" fill="#333" />
+                  <circle cx="35" cy="135" r="3" fill="#666" />
+                  <circle cx="72" cy="135" r="7" fill="#333" />
+                  <circle cx="72" cy="135" r="3" fill="#666" />
+                  <circle cx="10" cy="10" r="5" fill="rgba(255,255,255,0.7)" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <hr class="review-divider" />
+
+          <!-- Review Item 2 -->
+          <div class="review-item">
+            <div class="review-header">
+              <div class="review-avatar"></div>
+              <div class="review-meta">
+                <span class="review-name">Fullname</span>
+                <div class="review-stars">
+                  <span class="reviews-star filled">★</span>
+                  <span class="reviews-star filled">★</span>
+                  <span class="reviews-star filled">★</span>
+                  <span class="reviews-star">★</span>
+                  <span class="reviews-star">★</span>
+                </div>
+              </div>
+            </div>
+            <p class="review-text">
+              Great work! The quality is excellent and the attention to detail
+              really shows. Highly recommended.
+            </p>
+            <div class="review-images">
+              <div class="review-img-card">
+                <svg
+                  viewBox="0 0 260 160"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="review-img"
+                >
+                  <rect width="260" height="160" fill="#e0e4e8" />
+                  <rect width="260" height="95" fill="#b8c8d4" />
+                  <rect x="0" y="30" width="30" height="68" fill="#888ea0" />
+                  <rect x="5" y="35" width="6" height="8" fill="#6a707e" />
+                  <rect x="15" y="35" width="6" height="8" fill="#6a707e" />
+                  <rect x="5" y="50" width="6" height="8" fill="#6a707e" />
+                  <rect x="15" y="50" width="6" height="8" fill="#6a707e" />
+                  <rect x="32" y="15" width="40" height="83" fill="#9aa0b0" />
+                  <rect x="37" y="20" width="7" height="9" fill="#7a8090" />
+                  <rect x="50" y="20" width="7" height="9" fill="#7a8090" />
+                  <rect x="37" y="36" width="7" height="9" fill="#7a8090" />
+                  <rect x="50" y="36" width="7" height="9" fill="#7a8090" />
+                  <rect x="180" y="20" width="35" height="78" fill="#888ea0" />
+                  <rect x="185" y="26" width="7" height="9" fill="#6a707e" />
+                  <rect x="198" y="26" width="7" height="9" fill="#6a707e" />
+                  <rect x="220" y="10" width="40" height="88" fill="#9aa0b0" />
+                  <rect x="225" y="16" width="7" height="9" fill="#7a8090" />
+                  <rect x="238" y="16" width="7" height="9" fill="#7a8090" />
+                  <rect y="95" width="260" height="65" fill="#c8ccd0" />
+                  <rect
+                    x="90"
+                    y="108"
+                    width="80"
+                    height="14"
+                    rx="2"
+                    fill="#e8e8e8"
+                  />
+                  <rect x="90" y="108" width="12" height="14" fill="#e05a28" />
+                  <rect x="114" y="108" width="12" height="14" fill="#e05a28" />
+                  <rect x="138" y="108" width="12" height="14" fill="#e05a28" />
+                  <rect
+                    x="115"
+                    y="75"
+                    width="28"
+                    height="38"
+                    rx="3"
+                    fill="#f0c040"
+                  />
+                  <rect
+                    x="118"
+                    y="80"
+                    width="4"
+                    height="28"
+                    fill="#e05a28"
+                    opacity="0.7"
+                  />
+                  <rect
+                    x="135"
+                    y="80"
+                    width="4"
+                    height="28"
+                    fill="#e05a28"
+                    opacity="0.7"
+                  />
+                  <circle cx="129" cy="68" r="12" fill="#d4956a" />
+                  <ellipse cx="129" cy="60" rx="14" ry="7" fill="#f0c040" />
+                  <rect
+                    x="115"
+                    y="58"
+                    width="28"
+                    height="5"
+                    rx="2"
+                    fill="#f0c040"
+                  />
+                  <line
+                    x1="143"
+                    y1="88"
+                    x2="165"
+                    y2="80"
+                    stroke="#d4956a"
+                    stroke-width="5"
+                    stroke-linecap="round"
+                  />
+                  <rect
+                    x="116"
+                    y="110"
+                    width="10"
+                    height="20"
+                    rx="2"
+                    fill="#444"
+                  />
+                  <rect
+                    x="132"
+                    y="110"
+                    width="10"
+                    height="20"
+                    rx="2"
+                    fill="#444"
+                  />
+                  <polygon points="80,130 90,95 100,130" fill="#e05a28" />
+                  <line
+                    x1="80"
+                    y1="130"
+                    x2="100"
+                    y2="130"
+                    stroke="#e05a28"
+                    stroke-width="3"
+                  />
+                  <rect
+                    x="82"
+                    y="107"
+                    width="16"
+                    height="3"
+                    fill="white"
+                    opacity="0.6"
+                  />
+                  <polygon points="168,130 178,95 188,130" fill="#e05a28" />
+                  <line
+                    x1="168"
+                    y1="130"
+                    x2="188"
+                    y2="130"
+                    stroke="#e05a28"
+                    stroke-width="3"
+                  />
+                  <rect
+                    x="170"
+                    y="107"
+                    width="16"
+                    height="3"
+                    fill="white"
+                    opacity="0.6"
+                  />
+                </svg>
+              </div>
+              <div class="review-img-card">
+                <svg
+                  viewBox="0 0 260 160"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="review-img"
+                >
+                  <rect width="260" height="160" fill="#dde3ea" />
+                  <rect width="260" height="95" fill="#c5d5e8" />
+                  <polygon points="0,95 40,50 80,95" fill="#a0b4c8" />
+                  <polygon points="55,95 110,28 165,95" fill="#8fa3b8" />
+                  <polygon points="130,95 195,42 260,95" fill="#a0b4c8" />
+                  <rect y="95" width="260" height="65" fill="#c8d4bc" />
+                  <rect x="10" y="42" width="32" height="56" fill="#b0bec5" />
+                  <rect x="14" y="47" width="6" height="8" fill="#90a4ae" />
+                  <rect x="24" y="47" width="6" height="8" fill="#90a4ae" />
+                  <rect x="95" y="22" width="40" height="76" fill="#b0bec5" />
+                  <rect x="100" y="28" width="7" height="9" fill="#90a4ae" />
+                  <rect x="113" y="28" width="7" height="9" fill="#90a4ae" />
+                  <line
+                    x1="175"
+                    y1="95"
+                    x2="175"
+                    y2="8"
+                    stroke="#d4a017"
+                    stroke-width="3"
+                  />
+                  <line
+                    x1="145"
+                    y1="12"
+                    x2="215"
+                    y2="12"
+                    stroke="#d4a017"
+                    stroke-width="2.5"
+                  />
+                  <line
+                    x1="175"
+                    y1="12"
+                    x2="213"
+                    y2="25"
+                    stroke="#999"
+                    stroke-width="1.5"
+                  />
+                  <rect
+                    x="188"
+                    y="105"
+                    width="45"
+                    height="22"
+                    rx="2"
+                    fill="#d4a017"
+                  />
+                  <rect
+                    x="196"
+                    y="97"
+                    width="20"
+                    height="16"
+                    rx="2"
+                    fill="#b8860b"
+                  />
+                  <circle cx="198" cy="129" r="7" fill="#444" />
+                  <circle cx="226" cy="129" r="7" fill="#444" />
+                  <circle cx="10" cy="10" r="5" fill="rgba(255,255,255,0.7)" />
+                </svg>
+              </div>
+              <div class="review-img-card">
+                <svg
+                  viewBox="0 0 260 160"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="review-img"
+                >
+                  <rect width="260" height="160" fill="#dde3ea" />
+                  <rect width="260" height="95" fill="#c2d8ec" />
+                  <circle
+                    cx="230"
+                    cy="20"
+                    rx="14"
+                    fill="#f5d060"
+                    opacity="0.9"
+                  />
+                  <polygon points="0,95 55,38 110,95" fill="#9aafbf" />
+                  <polygon points="70,95 135,22 200,95" fill="#86a0b2" />
+                  <polygon points="160,95 215,48 260,95" fill="#9aafbf" />
+                  <rect y="95" width="260" height="65" fill="#bfcdb5" />
+                  <rect x="20" y="32" width="38" height="65" fill="#aabbc6" />
+                  <rect x="25" y="38" width="7" height="9" fill="#8fa4b0" />
+                  <rect x="37" y="38" width="7" height="9" fill="#8fa4b0" />
+                  <rect x="25" y="54" width="7" height="9" fill="#8fa4b0" />
+                  <rect x="37" y="54" width="7" height="9" fill="#8fa4b0" />
+                  <rect x="200" y="42" width="50" height="55" fill="#aabbc6" />
+                  <rect x="206" y="48" width="8" height="10" fill="#8fa4b0" />
+                  <rect x="220" y="48" width="8" height="10" fill="#8fa4b0" />
+                  <rect x="234" y="48" width="8" height="10" fill="#8fa4b0" />
+                  <line
+                    x1="135"
+                    y1="95"
+                    x2="135"
+                    y2="4"
+                    stroke="#e6b800"
+                    stroke-width="3"
+                  />
+                  <line
+                    x1="100"
+                    y1="8"
+                    x2="172"
+                    y2="8"
+                    stroke="#e6b800"
+                    stroke-width="2.5"
+                  />
+                  <line
+                    x1="135"
+                    y1="8"
+                    x2="170"
+                    y2="20"
+                    stroke="#aaa"
+                    stroke-width="1.5"
+                  />
+                  <rect
+                    x="50"
+                    y="105"
+                    width="50"
+                    height="22"
+                    rx="2"
+                    fill="#d4a017"
+                  />
+                  <rect
+                    x="58"
+                    y="97"
+                    width="24"
+                    height="16"
+                    rx="2"
+                    fill="#b8860b"
+                  />
+                  <circle cx="60" cy="129" r="7" fill="#333" />
+                  <circle cx="93" cy="129" r="7" fill="#333" />
+                  <circle cx="10" cy="10" r="5" fill="rgba(255,255,255,0.7)" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,87 @@
+/* ========== RECENT ACTIVITY ========== */
+
+.activity-wrapper {
+  background-color: #f0f2f4;
+  padding: 10px 48px;
+}
+
+.activity-title {
+  font-family: "Bold-pop";
+  font-size: 1.6rem;
+  color: #393e46;
+  margin-bottom: 20px;
+}
+
+.activity-container {
+  padding: 3rem;
+  padding-left: 4rem;
+  padding-right: 4rem;
+}
+
+.activity-card {
+  background-color: #d9f0f0;
+  border-radius: 16px;
+  padding: 0 32px;
+}
+
+.activity-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+}
+
+.activity-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.activity-service {
+  font-family: "Medium-pop";
+  font-size: 1rem;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.activity-date {
+  font-family: "Regular-pop";
+  font-size: 0.85rem;
+  color: #666666;
+  margin: 0;
+}
+
+.activity-divider {
+  border: none;
+  border-top: 2px solid #ffffff;
+  margin: 0;
+}
+
+/* Badges */
+.activity-badge {
+  font-family: "Regular-pop";
+  font-size: 0.95rem;
+  color: #ffffff;
+  padding: 10px 0;
+  border-radius: 999px;
+  width: 140px;
+  text-align: center;
+  display: inline-block;
+  margin-left: auto;
+}
+
+.activity-badge--pending {
+  background-color: #f5a623;
+}
+
+.activity-badge--accepted {
+  background-color: #00bcbc;
+}
+
+.activity-badge--cancelled {
+  background-color: #d0021b;
+}
+
+.activity-badge--completed {
+  background-color: #27ae60;
+}

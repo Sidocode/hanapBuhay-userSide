@@ -1,0 +1,239 @@
+/* ========== GIVE REVIEW MODAL ========== */
+
+.review-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+}
+
+.review-overlay.review-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.review-box {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 40px 32px;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.review-close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  color: #1a1a1a;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.review-close:hover {
+  opacity: 0.6;
+}
+
+.review-title {
+  font-family: "Bold-pop";
+  font-size: 1.2rem;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.review-subtitle {
+  font-family: "Regular-pop";
+  font-size: 0.85rem;
+  color: #888888;
+  margin: 4px 0 0 0;
+}
+
+/* Stars */
+.review-stars {
+  display: flex;
+  gap: 8px;
+}
+
+.review-star {
+  font-size: 2.2rem;
+  color: #e0e0e0;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  line-height: 1;
+  transition:
+    color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.review-star.active,
+.review-star.hovered {
+  color: #f5a623;
+  transform: scale(1.15);
+}
+
+/* Comment */
+.review-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.review-label {
+  font-family: "Regular-pop";
+  font-size: 0.95rem;
+  color: #888888;
+}
+
+.review-textarea {
+  border: none;
+  outline: none;
+  background-color: #d9f0f0;
+  border-radius: 8px;
+  padding: 12px;
+  font-family: "Regular-pop";
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  resize: none;
+  height: 110px;
+}
+
+/* Submit */
+.review-submit {
+  background-color: #393e46;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-family: "Medium-pop";
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  width: 100%;
+}
+
+.review-submit:hover {
+  opacity: 0.85;
+}
+
+/* Optional label */
+.review-optional {
+  font-family: "Regular-pop";
+  font-size: 0.8rem;
+  color: #bbbbbb;
+}
+
+/* Upload Area */
+.review-upload-area {
+  border: 1.5px dashed #cccccc;
+  border-radius: 10px;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+  position: relative;
+}
+
+.review-upload-area:hover,
+.review-upload-area.dragover {
+  border-color: #00bcbc;
+  background-color: #f0fbfb;
+}
+
+.review-image-input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+}
+
+.review-upload-text {
+  font-family: "Regular-pop";
+  font-size: 0.9rem;
+  color: #888888;
+  margin: 0;
+  text-align: center;
+}
+
+.review-upload-link {
+  color: #00bcbc;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.review-upload-hint {
+  font-family: "Regular-pop";
+  font-size: 0.78rem;
+  color: #bbbbbb;
+  margin: 0;
+}
+
+/* Image Previews */
+.review-preview-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.review-preview-item {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1.5px solid #e0e0e0;
+}
+
+.review-preview-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.review-preview-remove {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  background-color: rgba(0, 0, 0, 0.55);
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 0.65rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.review-preview-remove:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}

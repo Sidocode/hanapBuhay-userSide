@@ -1,0 +1,103 @@
+/* ========== SEARCH DROPDOWN ========== */
+
+.search-wrapper {
+  position: fixed;
+  top: 90px;
+  left: 0;
+  width: 100%;
+  background-color: #ffffff;
+  z-index: 999;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  border: solid;
+  border-width: 0.1px;
+  border-color: #65696f;
+}
+
+.search-columns {
+  display: flex;
+  gap: 24px;
+}
+
+.search-col {
+  flex: 1;
+}
+
+.search-wrapper.search-open {
+  max-height: 500px;
+}
+
+.search-container {
+  padding: 20px 48px 32px;
+}
+
+/* Search Input */
+.search-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 4px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  font-family: "Regular-pop";
+  font-size: 1rem;
+  color: #333333;
+  width: 100%;
+}
+
+.search-input::placeholder {
+  color: #aaaaaa;
+}
+
+.search-divider {
+  border: none;
+  border-top: 1px solid #dddddd;
+  margin: 12px 0 24px;
+}
+
+/* Columns */
+.search-columns {
+  gap: 0;
+}
+
+.search-col-border {
+  border-right: 1px solid #dddddd;
+  padding-right: 40px;
+}
+
+.search-col:nth-child(2) {
+  padding-left: 40px; /* 👈 space on left side of "All services" */
+}
+
+.search-col-title {
+  font-family: "Bold-pop";
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.search-col-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.search-col-list li {
+  margin-bottom: 8px;
+}
+
+.search-col-list li a {
+  font-family: "Regular-pop";
+  font-size: 0.88rem;
+  color: #444444;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.search-col-list li a:hover {
+  color: #00bcbc;
+}

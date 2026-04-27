@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>home</title>
+
+    <link rel="stylesheet" href="css/Fonts.css" />
+    <link rel="stylesheet" href="css/components/navbar.css" />
+    <link rel="stylesheet" href="css/components/searchdropdown.css" />
+    <link rel="stylesheet" href="css/components/hero.css" />
+    <link rel="stylesheet" href="css/components/stats.css" />
+    <link rel="stylesheet" href="css/components/activity.css" />
+  </head>
+  <body style="margin: 0; padding: 0; background-color: #f2f3f4">
+    <nav class="nav-wrapper">
+      <div class="nav-container">
+        <!-- Logo -->
+        <a class="nav-logo" href="home.html">
+          <img src="asset/white-logo.png" alt="Hanapbuhay" />
+        </a>
+
+        <!-- Nav Links — Center -->
+        <ul class="nav-links">
+          <li class="nav-link-item">
+            <a class="nav-link active" href="home.html">Home</a>
+          </li>
+          <li class="nav-link-item">
+            <a class="nav-link" href="booking-status.html">Booking status</a>
+          </li>
+          <li class="nav-link-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+        </ul>
+
+        <!-- Icons — Right -->
+        <div class="nav-icons">
+          <!-- Search -->
+          <a href="#" class="nav-icon-btn" id="searchBtn">
+            <svg
+              width="31"
+              height="30"
+              viewBox="0 0 31 30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M21.6379 21.3L26.0778 25.5M24.6461 14.3C24.6461 19.7124 20.159 24.1 14.6238 24.1C9.08868 24.1 4.60156 19.7124 4.60156 14.3C4.60156 8.88761 9.08868 4.5 14.6238 4.5C20.159 4.5 24.6461 8.88761 24.6461 14.3Z"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </a>
+
+          <!-- Message -->
+          <a href="messages.html" class="nav-icon-btn">
+            <svg
+              width="31"
+              height="30"
+              viewBox="0 0 31 30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9.58796 15.1057V15M15.34 15.1057V15M21.092 15.1057V15M26.844 15C26.844 16.6172 26.4951 18.1547 25.8668 19.5445L26.8462 26.2489L20.9709 24.8125C19.3064 25.7279 17.3856 26.25 15.34 26.25C8.98648 26.25 3.83594 21.2132 3.83594 15C3.83594 8.7868 8.98648 3.75 15.34 3.75C21.6935 3.75 26.844 8.7868 26.844 15Z"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+
+          <!-- Profile -->
+          <a href="profile.html" class="nav-icon-btn">
+            <svg
+              width="31"
+              height="30"
+              viewBox="0 0 31 30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M26.077 25.75L26.0774 21.2504C26.0776 18.765 24.0172 16.75 21.4754 16.75H9.20413C6.66269 16.75 4.60237 18.7644 4.60208 21.2495L4.60156 25.75M19.9417 7.5C19.9417 9.98528 17.8813 12 15.3397 12C12.798 12 10.7376 9.98528 10.7376 7.5C10.7376 5.01472 12.798 3 15.3397 3C17.8813 3 19.9417 5.01472 19.9417 7.5Z"
+                stroke="white"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ========== SEARCH DROPDOWN ========== -->
+    <div class="search-wrapper" id="searchDropdown">
+      <div class="search-container">
+        <!-- Search Input -->
+        <div class="search-input-wrap">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 31 30"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M21.6379 21.3L26.0778 25.5M24.6461 14.3C24.6461 19.7124 20.159 24.1 14.6238 24.1C9.08868 24.1 4.60156 19.7124 4.60156 14.3C4.60156 8.88761 9.08868 4.5 14.6238 4.5C20.159 4.5 24.6461 8.88761 24.6461 14.3Z"
+              stroke="#888"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+          </svg>
+          <input type="text" class="search-input" placeholder="Search" />
+        </div>
+
+        <hr class="search-divider" />
+
+        <!-- Search Columns -->
+        <div class="search-columns">
+          <div class="search-col search-col-border">
+            <p class="search-col-title">Popular services</p>
+            <ul class="search-col-list">
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+            </ul>
+          </div>
+
+          <div class="search-col">
+            <p class="search-col-title">All services</p>
+            <ul class="search-col-list">
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+            </ul>
+          </div>
+
+          <div class="search-col">
+            <p class="search-col-title">All cities</p>
+            <ul class="search-col-list">
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+            </ul>
+          </div>
+
+          <div class="search-col">
+            <p class="search-col-title">All barangay</p>
+            <ul class="search-col-list">
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+              <li><a href="#">House cleaning</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero-wrapper">
+      <div class="hero-container">
+        <!-- Left Content -->
+        <div class="hero-content">
+          <h1 class="hero-title">Welcome to your Dashboard</h1>
+          <p class="hero-subtitle">
+            Manage your bookings, explore services, and stay connected with our
+            comprehensive platform.
+          </p>
+
+          <!-- Search Bar -->
+          <div class="hero-search-wrap" id="heroSearchWrap">
+            <input
+              type="text"
+              class="hero-search-input"
+              placeholder="Search services"
+              id="heroSearchInput"
+            />
+            <button class="hero-search-btn" id="heroSearchBtn">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 31 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M21.6379 21.3L26.0778 25.5M24.6461 14.3C24.6461 19.7124 20.159 24.1 14.6238 24.1C9.08868 24.1 4.60156 19.7124 4.60156 14.3C4.60156 8.88761 9.08868 4.5 14.6238 4.5C20.159 4.5 24.6461 8.88761 24.6461 14.3Z"
+                  stroke="#888"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Illustration -->
+        <div class="hero-illustration">
+          <img src="asset/ill.png" alt="illustration" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STATS ========== -->
+    <section class="stats-wrapper">
+      <div class="stats-container">
+        <!-- Active Bookings -->
+        <div class="stats-card">
+          <div class="stats-card-top">
+            <div class="stats-icon">
+              <svg
+                width="36"
+                height="35"
+                viewBox="0 0 36 35"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M30.0007 10.208L21.2314 18.8669C21.074 19.0224 20.9943 19.1003 20.9238 19.1616C19.7848 20.1528 18.0624 20.1529 16.9233 19.1617C16.8528 19.1003 16.7726 19.0224 16.615 18.8668C16.4574 18.7113 16.3786 18.6334 16.3081 18.5721C15.1691 17.5809 13.446 17.5809 12.3069 18.5721C12.2366 18.6333 12.158 18.7109 12.0012 18.8657L6 24.7913M30.0007 10.208L30 18.958M30.0007 10.208H21"
+                  stroke="#437F97"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <span class="stats-number">24</span>
+          </div>
+          <p class="stats-label">Active Bookings</p>
+        </div>
+
+        <!-- Completed Services -->
+        <div class="stats-card">
+          <div class="stats-card-top">
+            <div class="stats-icon">
+              <svg
+                width="36"
+                height="35"
+                viewBox="0 0 36 35"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M17.8551 5.83301C11.2808 5.83301 5.95117 11.0564 5.95117 17.4997C5.95117 23.943 11.2808 29.1663 17.8551 29.1663C24.4295 29.1663 29.7591 23.943 29.7591 17.4997C29.7591 11.0564 24.4295 5.83301 17.8551 5.83301Z"
+                  stroke="#1D6617"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M11.7344 14.9999L17.4161 20.7746L29.5922 8.40039"
+                  stroke="#1D6617"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <span class="stats-number">24</span>
+          </div>
+          <p class="stats-label">Completed Services</p>
+        </div>
+
+        <!-- Service Providers -->
+        <div class="stats-card">
+          <div class="stats-card-top">
+            <div class="stats-icon">
+              <svg
+                width="37"
+                height="36"
+                viewBox="0 0 37 36"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M32.3533 29.9999C32.3533 27.3875 29.781 25.165 26.1906 24.3413M23.1092 30C23.1092 26.6863 18.9705 24 13.8652 24C8.7598 24 4.62109 26.6863 4.62109 30M23.1092 19.5C26.5128 19.5 29.2719 16.8137 29.2719 13.5C29.2719 10.1863 26.5128 7.5 23.1092 7.5M13.8652 19.5C10.4616 19.5 7.70245 16.8137 7.70245 13.5C7.70245 10.1863 10.4616 7.5 13.8652 7.5C17.2687 7.5 20.0279 10.1863 20.0279 13.5C20.0279 16.8137 17.2687 19.5 13.8652 19.5Z"
+                  stroke="#9B9B9B"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <span class="stats-number">24</span>
+          </div>
+          <p class="stats-label">Service Providers</p>
+        </div>
+
+        <!-- Upcoming This Week -->
+        <div class="stats-card">
+          <div class="stats-card-top">
+            <div class="stats-icon">
+              <svg
+                width="36"
+                height="35"
+                viewBox="0 0 36 35"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5.97266 11.667H29.8597M5.97266 11.667V24.5006C5.97266 26.1341 5.97266 26.9504 6.2981 27.5743C6.58436 28.1231 7.04081 28.5698 7.60264 28.8494C8.24073 29.167 9.07647 29.167 10.7454 29.167H25.0869C26.7559 29.167 27.5904 29.167 28.2285 28.8494C28.7903 28.5698 29.2483 28.1231 29.5345 27.5743C29.8597 26.951 29.8597 26.1358 29.8597 24.5055V11.667M5.97266 11.667V10.5006C5.97266 8.86712 5.97266 8.04977 6.2981 7.42586C6.58436 6.87706 7.04081 6.43119 7.60264 6.15156C8.24136 5.83366 9.0781 5.83366 10.7503 5.83366H11.9444M29.8597 11.667V10.4958C29.8597 8.86552 29.8597 8.04916 29.5345 7.42586C29.2483 6.87706 28.7903 6.43119 28.2285 6.15156C27.5898 5.83366 26.7548 5.83366 25.0826 5.83366H23.8879M23.8879 2.91699V5.83366M23.8879 5.83366H11.9444M11.9444 2.91699V5.83366"
+                  stroke="#ED652B"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <span class="stats-number">24</span>
+          </div>
+          <p class="stats-label">Upcoming This Week</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RECENT ACTIVITY ========== -->
+    <section class="activity-wrapper">
+      <div class="activity-container">
+        <h2 class="activity-title">Recent Activity</h2>
+
+        <div class="activity-card">
+          <!-- Row -->
+          <div class="activity-row">
+            <div class="activity-info">
+              <p class="activity-service">House Cleaning</p>
+              <p class="activity-date">2 days ago</p>
+            </div>
+            <span class="activity-badge activity-badge--pending">Pending</span>
+          </div>
+
+          <hr class="activity-divider" />
+
+          <!-- Row -->
+          <div class="activity-row">
+            <div class="activity-info">
+              <p class="activity-service">House Cleaning</p>
+              <p class="activity-date">2 days ago</p>
+            </div>
+            <span class="activity-badge activity-badge--accepted"
+              >Accepted</span
+            >
+          </div>
+
+          <hr class="activity-divider" />
+
+          <!-- Row -->
+          <div class="activity-row">
+            <div class="activity-info">
+              <p class="activity-service">House Cleaning</p>
+              <p class="activity-date">2 days ago</p>
+            </div>
+            <span class="activity-badge activity-badge--cancelled"
+              >Cancelled</span
+            >
+          </div>
+
+          <hr class="activity-divider" />
+
+          <!-- Row -->
+          <div class="activity-row">
+            <div class="activity-info">
+              <p class="activity-service">House Cleaning</p>
+              <p class="activity-date">2 days ago</p>
+            </div>
+            <span class="activity-badge activity-badge--completed"
+              >Completed</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

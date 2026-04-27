@@ -1,0 +1,104 @@
+/* ========== VIEW DETAILS MODAL ========== */
+
+.viewdetails-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+}
+
+.viewdetails-overlay.viewdetails-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.viewdetails-box {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 40px 32px;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Close Button */
+.viewdetails-close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  color: #1a1a1a;
+  cursor: pointer;
+  font-family: "Regular-pop";
+  transition: opacity 0.2s ease;
+}
+
+.viewdetails-close:hover {
+  opacity: 0.6;
+}
+
+/* Fields */
+.viewdetails-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.viewdetails-field-row {
+  display: flex;
+  gap: 24px;
+}
+
+.viewdetails-label {
+  font-family: "Regular-pop";
+  font-size: 0.95rem;
+  color: #888888;
+}
+
+.viewdetails-input {
+  border: none;
+  border-bottom: 1.5px solid #cccccc;
+  outline: none;
+  padding: 8px 0;
+  font-family: "Regular-pop";
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  background: transparent;
+  transition: border-color 0.2s ease;
+}
+
+.viewdetails-input:focus {
+  border-bottom-color: #00bcbc;
+}
+
+.viewdetails-textarea {
+  border: none;
+  outline: none;
+  background-color: #d9f0f0;
+  border-radius: 8px;
+  padding: 12px;
+  font-family: "Regular-pop";
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  resize: none;
+  height: 120px;
+}
